@@ -1,0 +1,6 @@
+{
+  "name": "वाचनाई",
+  "description": "इयत्ता १ ली ते ५ वी च्या मुलांसाठी परस्परसंवादी मराठी वाचन कौशल्य विकास ॲप — स्वर, बाराखडी, शब्द भांडार, २०० वाक्ये, १०० उतारे आणि खेळ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

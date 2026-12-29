@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Radiant sun / spark star above the open book -->
+    <path
+        android:fillColor="#FFFFE082"
+        android:pathData="M54,23L57.2,30.5L65.4,31.2L59.1,36.6L61,44.6L54,40.3L47,44.6L48.9,36.6L42.6,31.2L50.8,30.5Z" />
+    <!-- Open book shadow base -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M26,48C33,44.5 44,45 54,50C64,45 75,44.5 82,48L82,76C74,72.5 64,73.5 54,78.5C44,73.5 34,72.5 26,76Z" />
+    <!-- Left page -->
+    <path
+        android:fillColor="#FFFFFBF0"
+        android:pathData="M27,46C34,42.5 44.5,43.5 53,48.5L53,75C44.5,70.5 34,69.5 27,73Z" />
+    <!-- Right page -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M81,46C74,42.5 63.5,43.5 55,48.5L55,75C63.5,70.5 74,69.5 81,73Z" />
+    <!-- Book spine accent -->
+    <path
+        android:fillColor="#FF00897B"
+        android:pathData="M52.2,48.5L55.8,48.5L55.8,76.5L52.2,76.5Z" />
+    <!-- Book bottom ribbon/cover -->
+    <path
+        android:fillColor="#FF00796B"
+        android:pathData="M24,72.5C33,69 44,70.2 54,75C64,70.2 75,69 84,72.5L84,76.5C75,73.2 64,74.2 54,79C44,74.2 33,73.2 24,76.5Z" />
+    <!-- Stylized reading lines on left page -->
+    <path
+        android:fillColor="#FFFF7043"
+        android:pathData="M32,53L48,55.2L48,58L32,55.8Z" />
+    <path
+        android:fillColor="#FF26A69A"
+        android:pathData="M32,59.5L48,61.7L48,64.2L32,62Z" />
+    <!-- Stylized reading lines on right page -->
+    <path
+        android:fillColor="#FF5C6BC0"
+        android:pathData="M60,55.2L76,53L76,55.8L60,58Z" />
+    <path
+        android:fillColor="#FFFFA726"
+        android:pathData="M60,61.7L76,59.5L76,62L60,64.2Z" />
+</vector>
