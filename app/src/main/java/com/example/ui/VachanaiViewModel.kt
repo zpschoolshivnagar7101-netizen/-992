@@ -59,6 +59,9 @@ class VachanaiViewModel(application: Application) : AndroidViewModel(application
     private val _rewardToast = MutableSharedFlow<RewardToast>(extraBufferCapacity = 4)
     val rewardToast: SharedFlow<RewardToast> = _rewardToast.asSharedFlow()
 
+    private val _splashCompleted = MutableStateFlow(false)
+    val splashCompleted: StateFlow<Boolean> = _splashCompleted.asStateFlow()
+
     val speechState: StateFlow<SpeechState> = tts.state
     val recorderState: StateFlow<RecorderState> = recorder.state
 
@@ -117,6 +120,10 @@ class VachanaiViewModel(application: Application) : AndroidViewModel(application
                 _dataState.value = DataUiState.Error("डेटा लोड करताना अडचण आली: ${e.message ?: ""}")
             }
         }
+    }
+
+    fun markSplashCompleted() {
+        _splashCompleted.value = true
     }
 
     fun playTap() = soundEffects.playTap()

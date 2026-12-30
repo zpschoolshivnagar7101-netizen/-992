@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">वाचनाई</string>
+    <string name="splash_title">वाचनाई</string>
+    <string name="splash_tagline">चला, वाचायला शिकूया!</string>
+    <string name="splash_school_name">जिल्हा परिषद केंद्र शाळा शिवनगर</string>
+    <string name="splash_credit_label">संकल्पना व तांत्रिक सहाय्य</string>
+    <string name="splash_credit_name">श्री. संजीवन दत्तात्रय गंधे</string>
+    <string name="splash_kids_image_desc">पुस्तक आनंदाने वाचणारी भारतीय प्राथमिक शाळेतील मुले</string>
+    <string name="splash_mute_desc">पार्श्वसंगीत बंद करा</string>
+    <string name="splash_unmute_desc">पार्श्वसंगीत सुरू करा</string>
 </resources>

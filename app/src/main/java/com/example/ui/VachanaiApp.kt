@@ -1,5 +1,7 @@
 package com.example.ui
 
+import androidx.compose.animation.Crossfade
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -73,6 +75,7 @@ import com.example.ui.screens.GamesProgressScreen
 import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.PassagesScreen
 import com.example.ui.screens.SentencesScreen
+import com.example.ui.screens.SplashScreen
 import com.example.ui.screens.WordBankScreen
 import com.example.ui.theme.GameRedAccent
 import com.example.ui.theme.IndigoTertiary
@@ -105,6 +108,7 @@ fun VachanaiApp(viewModel: VachanaiViewModel) {
     val speechState by viewModel.speechState.collectAsStateWithLifecycle()
     val recorderState by viewModel.recorderState.collectAsStateWithLifecycle()
     val pendingQuizId by viewModel.pendingQuizPassageId.collectAsStateWithLifecycle()
+    val splashCompleted by viewModel.splashCompleted.collectAsStateWithLifecycle()
 
     val navController = rememberNavController()
     val navBackStackEntry by navController.currentBackStackEntryAsState()
@@ -130,6 +134,19 @@ fun VachanaiApp(viewModel: VachanaiViewModel) {
             }
         }
     }
+
+    Crossfade(
+        targetState = splashCompleted,
+        animationSpec = tween(durationMillis = 450),
+        label = "splash_to_home"
+    ) { showMainApp ->
+        if (!showMainApp) {
+            SplashScreen(
+                soundEnabled = progress.soundEnabled,
+                onFinished = { viewModel.markSplashCompleted() }
+            )
+            return@Crossfade
+        }
 
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         val isExpanded = maxWidth >= 680.dp
@@ -396,5 +413,6 @@ fun VachanaiApp(viewModel: VachanaiViewModel) {
                 }
             }
         }
+    }
     }
 }
